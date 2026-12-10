@@ -1,6 +1,6 @@
 # SAP Implementation Risk & Corporate Awareness
 
-Static Next.js awareness website for the `riskforsap/sap-implementation-risk` repository.
+Static Next.js awareness website for the `risk4sap/sap-implementation-risk` repository.
 
 ## Development
 
@@ -21,7 +21,7 @@ The static export is written to `out/`.
 
 The project is configured with the repository subpath:
 
-`https://riskforsap.github.io/sap-implementation-risk/`
+`https://risk4sap.github.io/sap-implementation-risk/`
 
 1. Push to the `main` branch.
 2. In GitHub repository settings, open **Pages**.

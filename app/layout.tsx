@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://riskforsap.github.io/sap-implementation-risk/"),
+  metadataBase: new URL("https://risk4sap.github.io/sap-implementation-risk/"),
   title: "SAP Implementation Risk & Corporate Awareness",
   description:
     "Independent awareness and due diligence guidance for SAP project governance and leadership.",
