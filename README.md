@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SAP Implementation Risk & Corporate Awareness
 
-## Getting Started
+Static Next.js awareness website for the `riskforsap/sap-implementation-risk` repository.
 
-First, run the development server:
+## Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Production export
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The static export is written to `out/`.
 
-## Learn More
+## GitHub Pages
 
-To learn more about Next.js, take a look at the following resources:
+The project is configured with the repository subpath:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+`https://riskforsap.github.io/sap-implementation-risk/`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Push to the `main` branch.
+2. In GitHub repository settings, open **Pages**.
+3. Set **Source** to **GitHub Actions**.
+4. Run or wait for the **Deploy to GitHub Pages** workflow.
 
-## Deploy on Vercel
+## Updating illustrative activity images
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The four activity image slots use local portrait PNG files (4:5 aspect ratio) in
+`public/images/activities/`. Replace those files to update the images, and edit
+the matching title, alt text, and description entries in `src/data/content.ts`.
+Keep the visuals generic and clearly illustrative; they are not evidence of
+any person's activities.
